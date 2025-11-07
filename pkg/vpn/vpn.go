@@ -50,7 +50,7 @@ func StartVPN(vpnAuthConfigFile string) error {
 	switch authInfo.Name {
 	case "tailscale":
 		args := []string{
-			"up", "--authkey", authInfo.JoinKey, "--timeout=30s", "--reset",
+			"up", "--authkey", authInfo.JoinKey, "--timeout=30s",
 		}
 		if authInfo.ControlServerURL != "" {
 			args = append(args, "--login-server", authInfo.ControlServerURL)
